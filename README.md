@@ -1,10 +1,14 @@
 # llm-ab-eval: statistics for comparing LLM variants
 
+[![ci](https://github.com/sn77mrk/llm-ab-eval/actions/workflows/ci.yml/badge.svg)](https://github.com/sn77mrk/llm-ab-eval/actions/workflows/ci.yml)
+
 Small, tested toolkit that answers the questions behind "is prompt/model B really better than A?":
 how many eval prompts do I need, when is a difference real, and which habits create fake wins.
 
 **All experiments use simulated eval sets with known ground truth**, so each statistical claim is checked against the truth.
 No real product or customer data is involved.
+
+![False positives from peeking and from many variants](results/figures/false_positives.png)
 
 ## What is inside
 | Module | Contents |
